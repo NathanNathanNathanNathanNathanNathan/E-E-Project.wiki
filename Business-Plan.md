@@ -2,7 +2,7 @@ A. Company Name: PlayLabs
 
 ***
 
-B. Long-Term Vision Statement - The mission of PlayLabs is to bring interactive and fun education for children. We strive to see the disabled youth become educated through the use of new accessible technology. This idea stemmed from a small startup in Sunnyvale called Square Panda. Their goal is to educate children through interactive and fun learning experiences, either at home or in the classroom. Like Square Panda, it would be exciting to see children experience an enhanced education, especially the disabled. Ideally, the target audience would initially be toddlers to young children residing within an underserved community. Afterwards, we plan to expand our outreach to many more communities regardless of background.
+B. Long-Term Vision Statement - The mission of PlayLabs is to bring interactive and fun education for children. We strive to see disabled children become educated through the use of new accessible technology. This idea stemmed from a small startup in Sunnyvale called Square Panda. Their goal is to educate children through interactive and fun learning experiences, either at home or in the classroom. Like Square Panda, it would be exciting to see children experience an enhanced education, especially the disabled. Ideally, the target audience would initially be toddlers to young children residing within an underserved community. Afterwards, we plan to expand our outreach to many more communities regardless of background.
 ***
 
 C. External opportunities that exist - (co-marketing with boys&girls club)
