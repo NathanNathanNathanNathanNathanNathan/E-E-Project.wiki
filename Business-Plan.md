@@ -1,9 +1,9 @@
-A. Company Name: PlayLabs <br>
-B. Long-Term Vision Statement -
-what are the goals?
-where did your idea come from ( a class, a job, a need)?
-what is the purpose, values and mission? List 2 or 3 key questions that will guide the startup's choices. These should be essential questions that serve as touchstones to direct your companies efforts. For instance, how can the startup have impact? What engages our passions?
- 
+A. Company Name: PlayLabs
+
+***
+
+B. Long-Term Vision Statement - The mission of PlayLabs is to bring interactive and fun foreign language education for toddlers and up. We strive to see the world become more connected through understanding each other's culture by learning more languages. This idea stemmed from a small startup in Sunnyvale called Square Panda. Their goal is to educate children through interactive and fun learning experiences, either at home or in the classroom. Like Square Panda, it would be exciting to see everyone experience different cultures in an interactive way, and therefore see the world become more connected. Ideally, the target audience would initially be children or teens residing within an underserved community. Afterwards, we plan to expand our outreach to many more communities regardless of background.
+***
 
 C. External opportunites that exist -
 here are some ideas you may consider:
