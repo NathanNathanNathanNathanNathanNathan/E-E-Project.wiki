@@ -11,10 +11,12 @@ C. External opportunities that exist - (co-marketing with boys&girls club)
 
 D. Teams - Give a picture and a[ biography for each person ](http://borg.csueastbay.edu/~grewe/CS230/Mat/EthicsInfo/BiosStrengths.html)in the leadership of your company (which are your groupmates) and discuss their strengths as it i relates to the formation of this startup tech company.[ Read this for more detailed discussion and example.](http://borg.csueastbay.edu/~grewe/CS230/Mat/EthicsInfo/BiosStrengths.html)
 
-E. Strategy: for next 3 to 5 years. In addition, please share at least one case studyu of the closest potential competitor and what you learned from it in terms of maximizing the startups potential for the future.
-key milestones/checkpoints described by OKRs ([read here about OKRS w/ Examples](http://borg.csueastbay.edu/~grewe/CS230/Mat/Lectures/Entrepreneur/Entrepreneur.html)) as it relates to the tech product/service your company will offer. You must have a minimum of 3 OKRs
-how to measure success metrics/measurables on EACH of your OKRs for your company.[ Read here about OKRs and Examples](http://borg.csueastbay.edu/~grewe/CS230/Mat/Lectures/Entrepreneur/Entrepreneur.html) -- note Later in Item 4 you will describe experiements you will create to measure the success of your OKRs
-how to differentiate from other companies in the field?
-:
+E. Strategy: for next 3 to 5 years:
+
+o - make sure they learn well from our products | kr - users would do better on knowledge/ skill tests if we test them before and after they use our product.
+
+o - have different accessibility options for disabled kids | kr - have multiple different options that could help various users with different disabilities such as sight, sound, or physical be able to play and learn with our products as well as maybe surveys to see how liked/well our products did.
+
+o - make sure users users have fun with our products | kr - we can survey users to see how much fun they had and if they didn't have much fun we can work on making the product more fun while also making sure they are getting a learning experience. The surveys would also help make sure we are balancing fun/learning
 
 F. Slogan - summary in 6 words or less the company's goals/objectives (here are some I have used for different research projects/labs: brining mobility to the low vision, human-centric vision solving real problems).
