@@ -19,4 +19,4 @@ o - have different accessibility options for disabled kids | kr - have multiple 
 
 o - make sure users users have fun with our products | kr - we can survey users to see how much fun they had and if they didn't have much fun we can work on making the product more fun while also making sure they are getting a learning experience. The surveys would also help make sure we are balancing fun/learning
 
-F. Slogan - summary in 6 words or less the company's goals/objectives (here are some I have used for different research projects/labs: brining mobility to the low vision, human-centric vision solving real problems).
+F. Slogan - Bringing gamification to children's education.
