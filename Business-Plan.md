@@ -19,14 +19,19 @@ Receive grant funding from The Department of Education since their mission is to
 
 D. Teams -
 
-Andrew Bustos
+Andrew Bustos - 
 ![Picture of Andrew Bustos](https://github.com/NathanNathanNathanNathanNathanNathan/E-E-Project/blob/main/headshot.jpg)
 
-Nathan
+Jennifer - In her role as Chief Compliance Officer, Jennifer Duong will be responsible for ensuring that the company operates in full compliance with all applicable laws and regulations. As a compliance officer, Jennifer are responsible for developing and maintaining an effective compliance program for the organization. This includes establishing policies and procedures to prevent violations of the law or regulation. Furthermore, she is responsible for monitoring organizational activities to identify potential non-compliance and investigating any reported concerns or complaints. As a result, Jennifer is commitment to ensuring a secure environment, which is ethical and responsible at all times, has always been my goal.
+
+![Picture of Jennifer](https://github.com/NathanNathanNathanNathanNathanNathan/E-E-Project/blob/main/IMG_7609.png)
+
+Nathan - Nathan Olaguer is the Experimentation and Progress Tracking Manager at PlayLabs. This role requires the oversite of experimentation at Playlabs as well as tracking the progress of different objectives the company seeks to accomplish over the next couple years. Nathan uses creative problems solving skills in order to make sure the services that are provided only improve in response to user feedback.  Nathan also used multitasking skills to make sure various different goals are receiving the same amount of attention as well as adjusting any strategies if needed.
 
 ![Picture of Nathan](https://github.com/NathanNathanNathanNathanNathanNathan/E-E-Project/blob/main/image.png)
 
-Shyam
+Shyam - Shyam Gupta serves as the Director Head of the Board of Ethics for PlayLabs, and ensures that we as a company operate with integrity and adheres to ethical standards in all aspects of its operations. Shyam has fostered a culture of transparency, honesty, and accountability, where employees are encouraged to speak up if they have any concerns about ethical practices or compliance issues from the company. 
+Shyam has multiple years of experience advising and collaborating with multiple personnel and corporate entities on complying with the ethics of the company. Prior to his appointment in 2019, he served as the Deputy Director of other personalized learning platforms.
 
 ![Picture of Shyam](https://github.com/NathanNathanNathanNathanNathanNathan/E-E-Project/blob/main/0.png)
 ***
