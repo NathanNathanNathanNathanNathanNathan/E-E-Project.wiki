@@ -17,7 +17,18 @@ Receive grant funding from The Department of Education since their mission is to
 
 ***
 
-D. Teams - Give a picture and a[ biography for each person ](http://borg.csueastbay.edu/~grewe/CS230/Mat/EthicsInfo/BiosStrengths.html)in the leadership of your company (which are your groupmates) and discuss their strengths as it i relates to the formation of this startup tech company.[ Read this for more detailed discussion and example.](http://borg.csueastbay.edu/~grewe/CS230/Mat/EthicsInfo/BiosStrengths.html)
+D. Teams -
+
+Andrew Bustos
+![Picture of Andrew Bustos](https://github.com/NathanNathanNathanNathanNathanNathan/E-E-Project/blob/main/headshot.jpg)
+
+Nathan
+
+![Picture of Nathan](https://github.com/NathanNathanNathanNathanNathanNathan/E-E-Project/blob/main/image.png)
+
+Shyam
+
+![Picture of Shyam](https://github.com/NathanNathanNathanNathanNathanNathan/E-E-Project/blob/main/0.png)
 ***
 E. Strategy: for next 3 to 5 years:
 
