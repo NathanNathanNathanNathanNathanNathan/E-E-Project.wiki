@@ -19,7 +19,8 @@ Receive grant funding from The Department of Education since their mission is to
 
 D. Teams -
 
-Andrew Bustos - 
+Andrew Bustos - As PlayLabs CTO, Andrew Bustos oversees all technology projects to ensure each one's goal is aligned with the overall mission. He ensures all major projects are planned extensively to help guarantee that each one is completed as efficient as possible. His educational background entails a Masters in Computer Science from University of Southern California in 2022, first obtaining his Bachelors at CSU East Bay in 2020. Andrew's past work involves working as a Design Lead at both Meta and Google for 4 years at each company, and as a senior software engineer at Patreon for 5 years.
+
 ![Picture of Andrew Bustos](https://github.com/NathanNathanNathanNathanNathanNathan/E-E-Project/blob/main/headshot.jpg)
 
 Jennifer - In her role as Chief Compliance Officer, Jennifer Duong will be responsible for ensuring that the company operates in full compliance with all applicable laws and regulations. As a compliance officer, Jennifer are responsible for developing and maintaining an effective compliance program for the organization. This includes establishing policies and procedures to prevent violations of the law or regulation. Furthermore, she is responsible for monitoring organizational activities to identify potential non-compliance and investigating any reported concerns or complaints. As a result, Jennifer is commitment to ensuring a secure environment, which is ethical and responsible at all times, has always been my goal.
