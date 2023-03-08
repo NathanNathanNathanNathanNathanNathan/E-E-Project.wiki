@@ -16,7 +16,7 @@ Receive funding from Y Combinator because they invest in innovative technology i
 ***
 
 D. Teams - Give a picture and a[ biography for each person ](http://borg.csueastbay.edu/~grewe/CS230/Mat/EthicsInfo/BiosStrengths.html)in the leadership of your company (which are your groupmates) and discuss their strengths as it i relates to the formation of this startup tech company.[ Read this for more detailed discussion and example.](http://borg.csueastbay.edu/~grewe/CS230/Mat/EthicsInfo/BiosStrengths.html)
-
+***
 E. Strategy: for next 3 to 5 years:
 
 o - make sure they learn well from our products | kr - users would do better on knowledge/ skill tests if we test them before and after they use our product.
@@ -24,5 +24,5 @@ o - make sure they learn well from our products | kr - users would do better on 
 o - have different accessibility options for disabled kids | kr - have multiple different options that could help various users with different disabilities such as sight, sound, or physical be able to play and learn with our products as well as maybe surveys to see how liked/well our products did.
 
 o - make sure users users have fun with our products | kr - we can survey users to see how much fun they had and if they didn't have much fun we can work on making the product more fun while also making sure they are getting a learning experience. The surveys would also help make sure we are balancing fun/learning
-
+***
 F. Slogan - Bringing accessible gamification to children's education.
