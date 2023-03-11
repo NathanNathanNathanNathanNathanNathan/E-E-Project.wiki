@@ -3,4 +3,7 @@ PlayLabs is committed to uphold its responsibility and integrity from the corpor
 ## Honest Marketing
 PlayLabs is committed to have responsible marketing techniques. We believe that truthful and accurate advertising is not only the right thing to do, but it also helps to build trust and credibility with our audience. We guarantee that our marketing efforts will always be grounded in ethical principles and in compliance with the law. 
 
+## Consumer Privacy
+At PlayLabs, we value consumer privacy and are committed to protecting personal user information. We will not share or sell personal information with third parties unless required by law or with explicit consent.
+
 Board - List 3 real people (maybe tech leaders) that you want on your board, a brief bio AND why you choose them for the board.
