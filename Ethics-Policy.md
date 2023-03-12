@@ -6,6 +6,8 @@ PlayLabs is committed to have responsible marketing techniques. We believe that 
 ## Consumer Privacy
 At PlayLabs, we value consumer privacy and are committed to protecting personal user information. We will not share or sell personal information with third parties unless required by law or with explicit consent. We strive to uphold customer satisfaction, and we will continuously review and improve our privacy practices to ensure they remain aligned with our core values and industry regulations. 
 
+## Safety and Precautions 
+We at PlayLabs place great importance on the safety of our products. 
 
 
 Board - List 3 real people (maybe tech leaders) that you want on your board, a brief bio AND why you choose them for the board.
