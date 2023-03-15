@@ -10,8 +10,7 @@ B. Motivation- Give an understanding of the desired company culture by answering
 
 4. Empathy-
 
-
-
+![](https://github.com/NathanNathanNathanNathanNathanNathan/E-E-Project/blob/940f780db35715c6f097c5f92882e19ecc3e2abd/CS230%20Project.png)
 
 
 C. Summary: **"Driven to build an inclusive industry."**
