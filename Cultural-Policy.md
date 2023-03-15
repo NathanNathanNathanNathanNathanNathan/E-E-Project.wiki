@@ -4,7 +4,7 @@ B. Motivation- Give an understanding of the desired company culture by answering
 
 1. Respect- Our goal at playLab is to recognize everyone's differences, understand their importance within the organization, and respond appropriately, politely, and with care.
 
-2. Integrity-
+2. Integrity- Every employee is expected to do the right thing at our company.
 
 3. Innovation-
 
