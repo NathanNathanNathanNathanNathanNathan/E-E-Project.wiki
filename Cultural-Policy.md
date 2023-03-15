@@ -6,9 +6,9 @@ B. Motivation- Give an understanding of the desired company culture by answering
 
 2. Integrity- Every employee is expected to do the right thing at our company.
 
-3. Innovation-
+3. Innovation- Whenever an employee has a creative idea, our company allows them to bring it to the company.
 
-4. Empathy-
+4. Empathy- To share our employees' experiences and needs, we continue to work with them.
 
 ![](https://github.com/NathanNathanNathanNathanNathanNathan/E-E-Project/blob/940f780db35715c6f097c5f92882e19ecc3e2abd/CS230%20Project.png)
 
