@@ -12,4 +12,6 @@ B. Motivation- Give an understanding of the desired company culture by answering
 
 
 
+
+
 C. Summary: **"Driven to build an inclusive industry."**
