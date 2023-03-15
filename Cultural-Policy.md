@@ -2,7 +2,7 @@ A. Core Values- It is PlayLab's philosophy to approach company culture in the sa
 
 B. Motivation- Give an understanding of the desired company culture by answering: What do you love? What do you fear?- As a team at PlayLab, we nurture, recognize, and invest in each other; working together to create an inclusive environment where everyone can freely express themselves. Our values can be maintained when we are open and transparent with one another and ensure that different communications are open and consistent. Taking action and executing well is our priority, and we are willing to go the extra mile to get things done. In order to create a safe environment for different ideas, we hold ourselves accountable for our actions. We continue to support our team by contributing to help build the skills they need to succeed in their roles. In order to succeed as a team, we need to understand others, listen to feedback, and work together to achieve goals. It is important to remain positive, to always look for ways to contribute, and to assume the best intentions. In order to build a business, we believe respect, integrity, innovation, and empathy place an important part in a business's success.
 
-1. Respect-
+1. Respect- Our goal at playLab is to recognize everyone's differences, understand their importance within the organization, and respond appropriately, politely, and with care.
 
 2. Integrity-
 
