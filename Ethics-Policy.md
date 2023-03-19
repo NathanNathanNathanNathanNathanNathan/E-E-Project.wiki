@@ -19,3 +19,4 @@ Monica Thurman reports directly to the CEO and leads PlayLabs' ethics and compli
 
 ![](https://static.wixstatic.com/media/85f354_54ef47f045c9431a9ecdec18daf38b22~mv2.jpg/v1/fill/w_2500,h_1890,al_c/85f354_54ef47f045c9431a9ecdec18daf38b22~mv2.jpg)
 
+We have chosen Monica Thurman, as she has over 17 years of experience working with companies on ethics and legal compliance. Some of these companies include Intel, XPO Logistics, Thomas Reuters and more. Monica Thurman has also been listed in the 2020 Top Attorneys Magazine where she was praised for her work in the ethics field. On top of her experience, Miss Thurman has a Doctor of Jurisprudence degree from the Mauer School of Law and has been a Houston mayoral appointee to serve as commissioner for the Houston Civil Service Commission.
