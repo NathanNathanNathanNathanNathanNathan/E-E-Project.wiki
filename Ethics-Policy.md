@@ -11,3 +11,7 @@ We at PlayLabs place great importance on the safety of our products. We pledge t
 
 
 Board - List 3 real people (maybe tech leaders) that you want on your board, a brief bio AND why you choose them for the board.
+
+### Board of Ethics
+
+#Monica Thurman 
