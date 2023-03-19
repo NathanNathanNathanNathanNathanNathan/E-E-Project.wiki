@@ -14,4 +14,4 @@ Board - List 3 real people (maybe tech leaders) that you want on your board, a b
 
 ### Board of Ethics
 
-#Monica Thurman 
+# Monica Thurman 
