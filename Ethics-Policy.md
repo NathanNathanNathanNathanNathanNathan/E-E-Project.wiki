@@ -20,3 +20,10 @@ Monica Thurman reports directly to the CEO and leads PlayLabs' ethics and compli
 ![](https://static.wixstatic.com/media/85f354_54ef47f045c9431a9ecdec18daf38b22~mv2.jpg/v1/fill/w_2500,h_1890,al_c/85f354_54ef47f045c9431a9ecdec18daf38b22~mv2.jpg)
 
 We have chosen Monica Thurman, as she has over 17 years of experience working with companies on ethics and legal compliance. Some of these companies include Intel, XPO Logistics, Thomas Reuters and more. Monica Thurman has also been listed in the 2020 Top Attorneys Magazine where she was praised for her work in the ethics field. On top of her experience, Miss Thurman has a Doctor of Jurisprudence degree from the Mauer School of Law and has been a Houston mayoral appointee to serve as commissioner for the Houston Civil Service Commission.
+
+## Thomas Stimson (Department Chair)
+Thomas Stimson is the Department Chair of the Board of Ethics at PlayLabs. Thomas joined PlayLabs in 2022 and overlooks PlayLabs' Ethics and Compliance Program, including conducting risk assessment and implementation of PlayLabs' Code of Conduct and related corporate policies worldwide. 
+
+![](https://pbs.twimg.com/profile_images/1311717114605076480/Efpqh3_W_400x400.jpg)
+
+We have chosen Thomas Stimson due to his experience working at AES corporation as the Vice President, Chief Ethics & Compliance Officer nearly a decade. Mr. Stimson has been a speaker at the American Conference Institute. He also has a B.A in Political Science, and a Juris Degree from the University of Virginia School of Law. 
