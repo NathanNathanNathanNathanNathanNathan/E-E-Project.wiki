@@ -38,18 +38,19 @@ Shyam has multiple years of experience advising and collaborating with multiple 
 ***
 E. Strategy: for the next 3 to 5 years:
 
+---
 o - make sure users learn well from our products 
 
 kr - users would do better on knowledge/learning tests if we test them before and after they use our product.
-
+---
 o - have different accessibility options for disabled kids 
 
 kr - have multiple different options that could help various users with different disabilities such as sight, sound, or physical be able to play and learn with our products as well as maybe surveys to see how liked/well our products did.
-
+---
 o - make sure users have fun with our products 
 
 kr - we can survey users to see how much fun they had and if they didn't have much fun we could work on making the product more fun while also making sure they are getting a learning experience. The surveys would also help make sure we are balancing fun and learning. 
-
+---
 Case Study - The closest competitor would have to be LeapFrog since they also specialize in making education fun for kids. They also design handheld gaming devices to facilitate the software they make. However, they don't seem to specialize in making either their games or handheld devices more accessible to children with disabilities. Catering to children with disabilities may be a niche market, but since so many can benefit from PlayLabs' accessible games, our startup would have a great chance to thrive. 
 ***
 F. Slogan - Bringing accessible gamification to children's education.
