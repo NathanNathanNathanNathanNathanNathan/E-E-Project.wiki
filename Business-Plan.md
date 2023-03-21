@@ -45,7 +45,7 @@ Key Result 1 - users would do better on knowledge/learning tests if we test them
 
 Objective 2 - have different accessibility options for disabled kids 
 
-Key Result 2- have multiple different options that could help various users with different disabilities such as sight, sound, or physical be able to play and learn with our products as well as maybe surveys to see how liked/well our products did.
+Key Result 2 - have multiple different options that could help various users with different disabilities such as sight, sound, or physical be able to play and learn with our products as well as maybe surveys to see how liked/well our products did.
 
 Objective 3 - make sure users have fun with our products 
 
