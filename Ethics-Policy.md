@@ -28,7 +28,7 @@ Thomas Stimson is the Department Chair of the Ethics and Compliance department a
 
 We have chosen Thomas Stimson due to his experience working at AES corporation as the Vice President, Chief Ethics & Compliance Officer nearly a decade. Mr. Stimson has been a speaker at the American Conference Institute. He also has a B.A in Political Science, and a Juris Degree from the University of Virginia School of Law. 
 
-##Heba Hamouda (Vice President)
+## Heba Hamouda (Vice President)
 Heba Hamouda is the Vice President of the Ethics and Compliance department at PlayLabs. Joining us in 2020, Heba assists PlayLabs with maintaining legal compliance with applicable laws and industry guidelines.
 ![](https://media.licdn.com/dms/image/D5603AQED2H2cUfKK0w/profile-displayphoto-shrink_800_800/0/1673915075346?e=2147483647&v=beta&t=BhbOReg84EcvVkMl9KS2_TkpvgzfC_jCeAJsbf9SDP4)
 
