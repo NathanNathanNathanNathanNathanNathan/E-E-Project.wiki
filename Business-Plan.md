@@ -39,15 +39,15 @@ Shyam has multiple years of experience advising and collaborating with multiple 
 E. Strategy: for the next 3 to 5 years:
 
 
-Objective 1 - make sure users learn well from our products 
+Objective 1 - Ensure users learn well and benefit from our products. 
 
 Key Result 1 - users would do better on knowledge/learning tests if we test them before and after they use our product.
 
-Objective 2 - have different accessibility options for disabled kids 
+Objective 2 - Ensure there are multiple accessibility options and features.
 
 Key Result 2 - have multiple different options that could help various users with different disabilities such as sight, sound, or physical be able to play and learn with our products as well as maybe surveys to see how liked/well our products did.
 
-Objective 3 - make sure users have fun with our products 
+Objective 3 - Ensure users have fun and are engaged with our products. 
 
 Key Result 3 - we can survey users to see how much fun they had and if they didn't have much fun we could work on making the product more fun while also making sure they are getting a learning experience. The surveys would also help make sure we are balancing fun and learning. 
 
