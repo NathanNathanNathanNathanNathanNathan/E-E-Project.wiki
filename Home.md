@@ -1,1 +1,3 @@
-Welcome to the E-E-Project wiki!
+# Welcome to our Entrepreneurism & Ethics wiki!
+
+[Business Plan](https://github.com/NathanNathanNathanNathanNathanNathan/E-E-Project/wiki/Business-Plan)
