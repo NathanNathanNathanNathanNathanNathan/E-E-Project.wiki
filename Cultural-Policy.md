@@ -15,5 +15,5 @@ Give an understanding of the desired company culture by answering: What do you l
 ![](https://github.com/NathanNathanNathanNathanNathanNathan/E-E-Project/blob/940f780db35715c6f097c5f92882e19ecc3e2abd/CS230%20Project.png)
 
 
-# Slogan
+# Summary
 "Driven to build an inclusive industry"
