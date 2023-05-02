@@ -10,7 +10,6 @@ At PlayLabs, we value consumer privacy and are committed to protecting personal 
 We at PlayLabs place great importance on the safety of our products. We pledge to maintain compliance with the laws and regulations related to product safety and continuously monitor and review our processes to ensure they remain effective and aligned with industry standards. We promise to adhere to high standards of ethical conduct with a balanced care in the interests of the public, employees, consumers, and the industry.
 
 
-Board - List 3 real people (maybe tech leaders) that you want on your board, a brief bio AND why you choose them for the board.
 
 # Board of Ethics
 
