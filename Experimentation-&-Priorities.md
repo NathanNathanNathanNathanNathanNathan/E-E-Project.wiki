@@ -1,4 +1,4 @@
-A - Experimentation 
+# Experimentation 
 
 Our goal is to make sure that our users have a productive learning experience with our products. An experiment we will be doing in order to test this involves having a test group of children who use our products and we would see how knowledgeable they are on certain skills/subjects. We would do this by asking right after a short session with our product how much they think they learned from it as a benchmark. Then after a month of play-testing our product, we would ask again if they are doing better in school and other learning environments. We could also look at the average grades of users before and after the testing process to compare if there is an increase. We would also look at the percentage of how many users who are getting increased learning outcomes and if 75% or more are showing increased learning then this experiment would be a success.
 
@@ -12,6 +12,6 @@ One way we could involve potential customers in our testing process could be by 
 
 In order to perform these tests we need to create cheaply made prototypes and in order to do that we acquire the hardware needed through a partnership with Microsoft and 3D printing other parts that are needed.
 
-B - Priorities
+# Priorities
 The most important objective that we will test first will be making sure we have accessibility options that cater to the user's needs.
 
