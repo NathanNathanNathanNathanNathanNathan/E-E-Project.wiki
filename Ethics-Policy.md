@@ -14,7 +14,7 @@ We at PlayLabs place great importance on the safety of our products. We pledge t
 # Board of Ethics
 
 ## Monica Thurman (President)  
-Monica Thurman reports directly to the CEO and leads PlayLabs' ethics and compliance department for its global operations. Miss Thurman has many years of experience assisting and navigating their direction and outlook of ethics and legal compliance. Her experience and perspective are a valuable asset to PlayLabs. 
+Monica Thurman reports directly to the CTO and leads PlayLabs' ethics and compliance department for its global operations. Miss Thurman has many years of experience assisting and navigating their direction and outlook of ethics and legal compliance. Her experience and perspective are a valuable asset to PlayLabs. 
 
 ![](https://static.wixstatic.com/media/85f354_54ef47f045c9431a9ecdec18daf38b22~mv2.jpg/v1/fill/w_2500,h_1890,al_c/85f354_54ef47f045c9431a9ecdec18daf38b22~mv2.jpg)
 
